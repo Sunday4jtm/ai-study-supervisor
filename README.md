@@ -88,7 +88,7 @@
 
 ## 下载
 
-当前版本 **3.6.0**（[更新日志](CHANGELOG.md)）· 安装包在 [Releases](../../releases/latest)
+当前版本 **3.6.1**（[更新日志](CHANGELOG.md)）· 安装包在 [Releases](../../releases/latest)
 
 <a id="windows-10--11"></a>
 
