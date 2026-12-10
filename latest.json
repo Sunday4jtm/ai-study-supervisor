@@ -1,6 +1,6 @@
 {
-  "version": "3.6.0",
-  "url": "https://github.com/Sunday4jtm/ai-study-supervisor/releases/tag/v3.6.0",
-  "notes": "3.6.0：笔记问答多会话、每日测验出题记录与历史保留，支持删除会话和出题记录；RAG 检索大幅提速，答案仍带来源。",
-  "published_at": "2026-12-09"
+  "version": "3.6.1",
+  "url": "https://github.com/Sunday4jtm/ai-study-supervisor/releases/tag/v3.6.1",
+  "notes": "3.6.1：桌面端各页面按需加载全面提速（首屏体积减小约 59%）；笔记问答页排版重做、提问框随内容伸缩；修复窄窗口布局与玻璃层渲染问题。",
+  "published_at": "2026-12-10"
 }
